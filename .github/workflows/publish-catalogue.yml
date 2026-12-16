@@ -3,7 +3,7 @@ name: Publish CDR catalogue
 # Sweeps every Australian residential-electricity plan from the CDR endpoints,
 # trims it to a compact catalogue, and publishes it as a GitHub Release asset.
 # The stable URL
-#   https://github.com/Artic0din/cdr-energy-research/releases/latest/download/catalogue.json.gz
+#   https://github.com/Metisary/cdr-energy-research/releases/latest/download/catalogue.json.gz
 # always resolves to the newest build (each run also keeps a dated tag).
 
 on:
